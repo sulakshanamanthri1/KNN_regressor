@@ -1,0 +1,20 @@
+body {
+    background-color: #f5f7fa;
+}
+
+h1 {
+    color: #1f77b4;
+    text-align: center;
+}
+
+.stButton>button {
+    background-color: #1f77b4;
+    color: white;
+    border-radius: 10px;
+    height: 3em;
+    width: 100%;
+}
+
+.stSelectbox, .stSlider {
+    margin-bottom: 20px;
+}
